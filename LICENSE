@@ -1,0 +1,52 @@
+MIT License
+
+The MIT License applies to this project's original code. Third-party code
+retains the licenses and notices identified in this file.
+
+Copyright (c) 2025 The Discrete Guidance Matching contributors
+
+The following upstream MIT notices apply to portions of Simulation_2D:
+
+  Copyright (c) 2023 ChenDRAG
+  Portions of the dataset, argument parsing, training and plotting code
+  are adapted from CEP.
+  https://github.com/ChenDRAG/CEP-energy-guided-diffusion/tree/main/Offline_RL_2D
+
+  Copyright (c) 2018 Ricky Tian Qi Chen and Will Grathwohl
+  Parts of the toy data generator in dataset/dataset.py come from FFJORD.
+  https://github.com/rtqichen/ffjord/blob/master/lib/toy_data.py
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party code under CC BY-NC 4.0
+
+Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+
+Simulation_2D/discrete_solver.py adapts Meta's discrete solver for guidance.
+The get_nearest_times function in Simulation_2D/utils.py comes from Meta's
+solver utilities. Parts of the models, data generators, training scripts,
+wrappers and notebooks in Simulation_2D also adapt Meta's 2D example.
+The solver file and these upstream-derived portions are licensed under
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Upstream sources:
+  https://github.com/facebookresearch/flow_matching/blob/main/flow_matching/solver/discrete_solver.py
+  https://github.com/facebookresearch/flow_matching/blob/main/flow_matching/solver/utils.py
+  https://github.com/facebookresearch/flow_matching/blob/main/examples/2d_discrete_flow_matching.ipynb
